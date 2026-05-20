@@ -1,0 +1,8 @@
+jupyter
+ipykernel
+langchain
+langchain-openai
+streamlit
+deepagents
+langchain-community
+faiss-cpu
