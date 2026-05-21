@@ -135,8 +135,8 @@ python3 rag_main.py
 ## 1. Clone the Repository
 
 ```bash
-git clone <github-repo-url>
-cd <repo-name>
+git clone https://github.com/kanubir/langchain-tutorial.git
+cd langchain-tutorial
 ```
 
 ## 2. Create Virtual Environment
